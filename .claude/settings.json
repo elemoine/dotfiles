@@ -19,5 +19,6 @@
   "language": "English",
   "autoDreamEnabled": true,
   "theme": "dark-daltonized",
-  "voiceEnabled": true
+  "voiceEnabled": true,
+  "model": "sonnet"
 }
