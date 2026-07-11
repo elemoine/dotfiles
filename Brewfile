@@ -14,7 +14,7 @@ brew "cargo-update"
 # Load/unload environment variables based on $PWD
 brew "direnv"
 # Pack, ship and run any application as a lightweight container
-brew "docker", link: false
+brew "docker"
 # Isolated development environments using Docker
 brew "docker-compose"
 # Simple, fast and user-friendly alternative to find
@@ -41,6 +41,8 @@ brew "jq"
 brew "lazygit"
 # Postgres C API library
 brew "libpq"
+# TIFF library and utilities
+brew "libtiff"
 # Utility for directing compilation
 brew "make"
 # Ambitious Vim-fork focused on extensibility and agility
@@ -69,8 +71,6 @@ brew "pstree"
 brew "ripgrep"
 # Safe, concurrent, practical language
 brew "rust"
-# Command-line interface for running and interacting with Temporal Server and UI
-brew "temporal"
 # Send macOS User Notifications from the command-line
 brew "terminal-notifier"
 # Tool to generate documentation from Terraform modules
@@ -103,8 +103,6 @@ cask "1password-cli"
 cask "brave-browser"
 # Open source IDE for exploring and testing APIs
 cask "bruno"
-# OpenAI's official ChatGPT desktop app
-cask "chatgpt"
 # Terminal-based AI coding assistant
 cask "claude-code@latest"
 # App to build and share containerised applications and microservices
