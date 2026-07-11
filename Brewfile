@@ -85,6 +85,8 @@ brew "tmuxp"
 brew "tree-sitter-cli"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Command-line client for WebSockets
+brew "websocat"
 # Internet file retriever
 brew "wget"
 # Tool for managing your YubiKey configuration
@@ -123,5 +125,6 @@ cask "raycast"
 cask "yubico-yubikey-manager"
 uv "httpie"
 uv "maturin"
+npm "@fission-ai/openspec"
 npm "child_process"
 npm "corepack"
