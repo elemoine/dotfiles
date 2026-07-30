@@ -33,6 +33,8 @@ brew "pinentry"
 brew "gnupg"
 # Task is a task runner/build tool that aims to be simpler and easier to use
 brew "go-task"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
 # Add GitHub support to git on the command-line
 brew "hub"
 # Lightweight and flexible command-line JSON processor
@@ -104,7 +106,7 @@ cask "brave-browser"
 # Open source IDE for exploring and testing APIs
 cask "bruno"
 # Terminal-based AI coding assistant
-cask "claude-code@latest"
+cask "claude-code"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
 cask "font-hack-nerd-font"
@@ -119,8 +121,8 @@ cask "karabiner-elements"
 cask "ngrok"
 # Control your tools with a few keystrokes
 cask "raycast"
-# Application for configuring any YubiKey
 cask "yubico-yubikey-manager"
+cargo "rustlings"
 uv "httpie"
 uv "maturin"
 npm "@fission-ai/openspec"
