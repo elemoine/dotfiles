@@ -70,6 +70,17 @@ brew:
 yubikey-bepo:
 	ykpersonalize -S 0b140c0938363707130512330f0d16188b948c89b8b6b787938592b38f8d9698a79e9fa0a1a2a3a4a5a69c2b28
 
+.PHONY: skills
+skills: $(HOME)/.claude/skills/herdr/SKILL.md $(HOME)/.claude/skills/grill-me/SKILL.md
+
+$(HOME)/.claude/skills/herdr/SKILL.md:
+	mkdir -p $(dir $@)
+	npx skills add herdrdev/herdr --skill herdr --agent claude-code --yes --global
+
+$(HOME)/.claude/skills/grill-me/SKILL.md:
+	mkdir -p $(dir $@)
+	npx skills add mattpocock/skills --skill grilling grill-me --agent claude-code --yes --global --copy
+
 .PHONY: crontab
 crontab:
 	crontab crontab
