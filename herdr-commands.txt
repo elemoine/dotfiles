@@ -1,0 +1,7 @@
+herdr workspace create --cwd $HOME/src/main --label "Alma main"
+herdr tab create --workspace wE --label git
+herdr tab create --workspace wE --label editor
+herdr pane run wE:p3 nvim
+herdr tab create --workspace wE --label tests
+herdr tab create --workspace wE --label stack
+herdr tab create --workspace wE --label agent
