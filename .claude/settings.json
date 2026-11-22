@@ -1,5 +1,9 @@
 {
+  "permissions": {
+    "defaultMode": "auto"
+  },
   "model": "sonnet",
+  "cleanupPeriodDays": 7,
   "hooks": {
     "SessionStart": [
       {
@@ -21,8 +25,8 @@
   "enabledPlugins": {
     "skill-creator@claude-plugins-official": true,
     "alma-authorized-mcps@alma-ai-marketplace": true,
-    "documentation@alma-ai-marketplace": true,
-    "gh-stack@alma-ai-marketplace": true
+    "gh-stack@alma-ai-marketplace": true,
+    "mattpocock-skills@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "alma-ai-marketplace": {
@@ -35,7 +39,26 @@
   },
   "language": "English",
   "effortLevel": "medium",
+  "modelSettings": {
+    "claude-sonnet-5": {
+      "effortLevel": "low"
+    },
+    "claude-fable-5-1": {
+      "effortLevel": "low"
+    },
+    "claude-opus-5": {
+      "effortLevel": "medium"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
   "autoDreamEnabled": true,
   "theme": "dark-daltonized",
+  "verbose": false,
   "voiceEnabled": true
 }
