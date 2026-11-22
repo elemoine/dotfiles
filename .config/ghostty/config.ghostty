@@ -3,3 +3,4 @@ link-previews = true
 copy-on-select = clipboard
 keybind = cmd+left=previous_tab
 keybind = cmd+right=next_tab
+custom-shader = shaders/cursor_sweep.glsl
