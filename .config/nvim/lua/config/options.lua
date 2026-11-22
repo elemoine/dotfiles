@@ -11,6 +11,10 @@ vim.opt.colorcolumn = "88"
 
 vim.opt.winbar = "%=%m %f"
 
+-- Monorepo: the Python LSP roots on the nearest pyproject.toml (e.g. apps/monolith),
+-- which would scope <leader>ff to a single app. Prefer the git repo root.
+vim.g.root_spec = { { ".git" }, "cwd" }
+
 vim.g.lazyvim_python_lsp = "ty"
 vim.g.lazyvim_python_ruff = "ruff"
 
