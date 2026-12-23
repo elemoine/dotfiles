@@ -1,9 +1,9 @@
 {
+  "cleanupPeriodDays": 7,
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "sonnet",
-  "cleanupPeriodDays": 7,
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {
@@ -26,7 +26,8 @@
     "skill-creator@claude-plugins-official": true,
     "alma-authorized-mcps@alma-ai-marketplace": true,
     "gh-stack@alma-ai-marketplace": true,
-    "mattpocock-skills@claude-plugins-official": true
+    "mattpocock-skills@claude-plugins-official": true,
+    "sdlc@alma-ai-marketplace": true
   },
   "extraKnownMarketplaces": {
     "alma-ai-marketplace": {
